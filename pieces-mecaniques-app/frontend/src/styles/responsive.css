@@ -1,0 +1,151 @@
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.25rem; }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+
+  .container {
+    padding: 0 15px;
+  }
+}
+
+/* Mobile (320px - 767px) */
+@media (max-width: 767px) {
+  :root {
+    font-size: 14px;
+  }
+
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+  h3 { font-size: 1.1rem; }
+  h4 { font-size: 1rem; }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  input, textarea, select {
+    font-size: 16px; /* Évite zoom iOS */
+  }
+
+  .img-cover {
+    height: 200px;
+  }
+
+  .container {
+    padding: 0 12px;
+  }
+
+  /* Navigation mobile */
+  .nav-mobile-menu {
+    display: block;
+  }
+
+  .nav-desktop-menu {
+    display: none;
+  }
+
+  /* Cards on mobile */
+  .card {
+    padding: 1rem;
+  }
+
+  /* Hide non-essential on mobile */
+  .hide-mobile {
+    display: none !important;
+  }
+
+  /* Fullwidth forms */
+  .form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .form-row > * {
+    width: 100%;
+  }
+}
+
+/* Small phones (320px - 479px) */
+@media (max-width: 479px) {
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.1rem; }
+
+  .mt-4, .mb-4 { margin: 1rem 0; }
+
+  .grid {
+    gap: 1rem;
+  }
+
+  .btn-small {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Landscape mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+  .hero-section {
+    padding: 2rem 0;
+  }
+
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+}
+
+/* Print */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* Dark mode support (optionnel) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --light: #1a1a1a;
+  }
+
+  body {
+    background-color: var(--secondary);
+    color: var(--light);
+  }
+
+  .card {
+    background-color: #2a2a2a;
+  }
+
+  input, textarea, select {
+    background-color: #2a2a2a;
+    color: var(--light);
+    border-color: #444;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

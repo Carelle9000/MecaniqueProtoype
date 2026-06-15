@@ -1,0 +1,123 @@
+.header {
+  background: linear-gradient(180deg, rgba(15, 15, 30, 0.95) 0%, rgba(26, 10, 46, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 217, 255, 0.1);
+  color: white;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  animation: slideInDown 0.5s ease-out;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+}
+
+.logo:hover {
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.2), rgba(168, 85, 247, 0.1));
+}
+
+.logo i {
+  background: linear-gradient(135deg, #00D9FF 0%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.2rem;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav a {
+  color: #e0e7ff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 0.3rem 0;
+}
+
+.nav a:hover {
+  color: #00D9FF;
+}
+
+.nav a::before {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00D9FF 0%, #A855F7 100%);
+  transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.nav a:hover::before {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.header-actions .btn {
+  animation: none;
+  padding: 8px 16px;
+  font-size: 0.8rem;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .header-wrapper {
+    gap: 1rem;
+  }
+
+  .logo span {
+    display: none;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .header-actions {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .header-actions .btn {
+    width: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    gap: 1.5rem;
+    font-size: 0.9rem;
+  }
+}

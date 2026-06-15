@@ -1,0 +1,149 @@
+═══════════════════════════════════════════════════════════════════════════════
+                  🖼️  CHEMINS RAPIDES POUR LES IMAGES
+═══════════════════════════════════════════════════════════════════════════════
+
+📍 OÙ PLACER VOS IMAGES?
+═══════════════════════════════════════════════════════════════════════════════
+
+🎨 OPTION 1: IMAGES STATIQUES (PLUS SIMPLE) ⭐⭐⭐
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📂 Dossier: C:\Users\DELL5500\Documents\Prototype\pieces-mecaniques-app
+              \frontend\public\images\
+
+  📁 Structure:
+     images/
+     ├── hero-background.jpg
+     ├── logo.png
+     ├── products/
+     │   ├── alternator.jpg
+     │   ├── filter.jpg
+     │   └── brake-pads.jpg
+     └── icons/
+         ├── delivery.svg
+         └── support.svg
+
+  🔗 Accès dans le code:
+     CSS:  background: url('/images/hero-background.jpg');
+     HTML: <img src="/images/logo.png" />
+     React: <img src="/images/products/alternator.jpg" />
+
+  📊 Avantages:
+     ✅ Très simple
+     ✅ Aucune configuration
+     ✅ Cache navigateur
+     ✅ Performance optimale
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔧 OPTION 2: IMAGES BACKEND (POUR PRODUITS DYNAMIQUES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📂 Dossier: C:\Users\DELL5500\Documents\Prototype\pieces-mecaniques-app
+              \backend\public\images\
+
+  📁 Structure:
+     images/
+     ├── products/
+     │   ├── ALT-120-001.jpg
+     │   ├── FIL-AIR-001.jpg
+     │   └── FRE-PAD-001.jpg
+     └── categories/
+         ├── electrical.jpg
+         └── filtration.jpg
+
+  🔗 Accès dans le code:
+     URL: http://localhost:8000/images/products/ALT-120-001.jpg
+     React: <img src="http://localhost:8000/images/products/ALT-120-001.jpg" />
+
+  📊 Avantages:
+     ✅ Images persistantes
+     ✅ Peut être en base de données
+     ✅ Facile à gérer côté admin
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📤 OPTION 3: UPLOADS DYNAMIQUES (POUR ADMIN)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📂 Dossier: C:\Users\DELL5500\Documents\Prototype\pieces-mecaniques-app
+              \backend\uploads\
+
+  🔗 Accès:
+     URL: http://localhost:8000/uploads/image-uploadee.jpg
+
+  📊 Avantages:
+     ✅ Upload depuis formulaire
+     ✅ Noms auto-générés
+     ✅ Gestion d'accès possible
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚡ ÉTAPES RAPIDES
+═══════════════════════════════════════════════════════════════════════════════
+
+1️⃣  TROUVER LE DOSSIER:
+    Ouvrir l'explorateur Windows:
+    C:\Users\DELL5500\Documents\Prototype\pieces-mecaniques-app\frontend\public\images\
+
+2️⃣  PLACER VOTRE IMAGE:
+    Copier/coller votre JPG ou PNG dans le dossier
+
+3️⃣  UTILISER L'IMAGE:
+    Dans CSS:  url('/images/mon-image.jpg')
+    Dans HTML: <img src="/images/mon-image.jpg" />
+    Dans React: <img src="/images/mon-image.jpg" />
+
+4️⃣  VOILÀ! 🎉
+    L'image s'affichera automatiquement!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Dossiers créés:
+   [✓] frontend/public/images/
+   [✓] frontend/src/assets/images/
+   [✓] backend/public/images/
+   [✓] backend/uploads/
+
+✅ Configuration:
+   [✓] Express configure pour servir les fichiers statiques
+   [✓] Vite configure pour le frontend public
+
+✅ Prêt à utiliser:
+   Vous pouvez commencer à placer vos images!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 EXEMPLE CONCRET: CHANGER L'IMAGE HERO
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Prendre une image JPG de pièces mécaniques
+   Taille recommandée: 1600x900px
+
+2. Placer dans: frontend/public/images/
+   Nommer: hero-mechanical-parts.jpg
+
+3. Mettre à jour Home.css:
+   .hero {
+     background: url('/images/hero-mechanical-parts.jpg') center/cover;
+   }
+
+4. Rafraîchir le navigateur (Ctrl+F5)
+   VOILÀ! 🎉
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION COMPLÈTE
+═══════════════════════════════════════════════════════════════════════════════
+
+Voir le fichier: GUIDE_IMAGES.md
+Pour plus de détails sur:
+• Configuration Express/Multer
+• Upload dynamique depuis admin
+• Recommandations de formats
+• Code d'exemple complet
+
+═══════════════════════════════════════════════════════════════════════════════

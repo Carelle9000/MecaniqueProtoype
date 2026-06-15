@@ -1,0 +1,49 @@
+{
+  "voiture": {
+    "name": "Voitures Légères",
+    "brands": {
+      "Toyota": ["Corolla", "Land Cruiser", "Hilux", "Avensis", "Yaris", "Vios"],
+      "Peugeot": ["206", "301", "308", "307", "3008", "208"],
+      "Renault": ["Logan", "Clio", "Duster", "Megane", "Sandero"],
+      "Honda": ["Civic", "Accord", "CR-V", "Jazz"],
+      "Nissan": ["Qashqai", "Altima", "March", "X-Trail"],
+      "Hyundai": ["Elantra", "Tucson", "i10", "Accent"],
+      "Kia": ["Cerato", "Sorento", "Picanto"],
+      "Mercedes": ["C-Class", "E-Class", "A-Class"],
+      "BMW": ["3-Series", "5-Series", "X3"],
+      "Ford": ["Focus", "Fiesta", "EcoSport"]
+    }
+  },
+  "camion": {
+    "name": "Camions & Poids Lourds",
+    "brands": {
+      "Mercedes": ["Actros", "Atego", "Sprinter"],
+      "MAN": ["TGX", "TGM", "LE"],
+      "Volvo": ["FH", "FM", "FE"],
+      "DAF": ["XF", "CF", "LF"],
+      "Iveco": ["Stralis", "Eurocargo", "Daily"],
+      "Isuzu": ["Giga", "Forward"],
+      "Mitsubishi": ["Fuso", "Rosa"]
+    }
+  },
+  "engin_btp": {
+    "name": "Engins BTP & Agricoles",
+    "brands": {
+      "Caterpillar": ["320", "330", "336"],
+      "Komatsu": ["PC200", "PC300", "PC400"],
+      "JCB": ["3CX", "4CX"],
+      "John Deere": ["7530", "7630"],
+      "Massey Ferguson": ["290", "385", "390"]
+    }
+  },
+  "moto": {
+    "name": "Motos & Tricycles",
+    "brands": {
+      "Yamaha": ["YZF-R1", "MT-07", "XJR"],
+      "Honda": ["CB500", "CBR600", "XR200"],
+      "Suzuki": ["GSX-R750", "Bandit"],
+      "Bajaj": ["Pulsar", "Discover"],
+      "TVS": ["Apache", "Star City"]
+    }
+  }
+}
